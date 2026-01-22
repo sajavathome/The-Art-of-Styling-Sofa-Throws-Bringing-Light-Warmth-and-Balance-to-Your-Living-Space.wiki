@@ -9,13 +9,13 @@ Throws also allow homeowners to experiment with trends without long-term commitm
 
 ## Creating a Calm and Elegant Look with White Throws
 
-Neutral tones have a timeless appeal, and few colors embody elegance and calm as effectively as white. Choosing **[[white throws for sofas](https://sajavathome.in/collections/white-throws-for-sofas)](https://sajavathome.in/collections/white-throws-for-sofas)** helps create a light, airy atmosphere that makes a living room feel open and serene. White throws work particularly well in spaces with neutral palettes, enhancing natural light and contributing to a sense of spaciousness.
+Neutral tones have a timeless appeal, and few colors embody elegance and calm as effectively as white. Choosing [white throws for sofas](https://sajavathome.in/collections/white-throws-for-sofas) helps create a light, airy atmosphere that makes a living room feel open and serene. White throws work particularly well in spaces with neutral palettes, enhancing natural light and contributing to a sense of spaciousness.
 
 They also provide a versatile base for layering. When paired with textured cushions, wooden furniture, or soft rugs, white throws highlight surrounding elements without overpowering them. Their understated nature allows other design details to shine, making them an excellent choice for minimalist, Scandinavian, or contemporary interiors that prioritize balance and simplicity.
 
 ## Adding Warmth and Energy with Yellow Sofa Throws
 
-Color has a powerful influence on mood, and yellow is often associated with warmth, optimism, and creativity. Incorporating **[[yellow throws for sofas](https://sajavathome.in/collections/yellow-throws-for-sofas)](https://sajavathome.in/collections/yellow-throws-for-sofas)** into a living space instantly brightens the room and adds a cheerful touch. Yellow throws are particularly effective in neutral or muted interiors, where they act as an accent that draws the eye and creates visual interest.
+Color has a powerful influence on mood, and yellow is often associated with warmth, optimism, and creativity. Incorporating [yellow throws for sofas](https://sajavathome.in/collections/yellow-throws-for-sofas) into a living space instantly brightens the room and adds a cheerful touch. Yellow throws are particularly effective in neutral or muted interiors, where they act as an accent that draws the eye and creates visual interest.
 
 Different shades of yellow can evoke different feelings. Soft pastel yellows create a gentle, welcoming vibe, while deeper mustard tones add richness and depth. When styled thoughtfully, yellow throws can energize a space without overwhelming it, striking a balance between boldness and comfort.
 
